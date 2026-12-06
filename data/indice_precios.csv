@@ -1,0 +1,49 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+Arequipa (Perú),alquiler,todos,125,4000,2600.0,7517.0,1150,22.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-arequipa-peru,diciembre de 2026
+Arequipa (Perú),alquiler,Apartamentos,51,2800,,,805,21.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-arequipa-peru,diciembre de 2026
+Arequipa (Perú),alquiler,Casas,63,5625,,,1617,23.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-arequipa-peru,diciembre de 2026
+"Ate, Lima (Perú)",alquiler,todos,36,1600,1275.0,2125.0,460,19.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-ate-lima-peru,diciembre de 2026
+"Ate, Lima (Perú)",alquiler,Apartamentos,31,1600,,,460,19.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-ate-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",alquiler,todos,237,2765,2365.0,3560.0,795,43.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",alquiler,Apartamentos,214,2800,,,805,43.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-barranco-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",alquiler,todos,67,2300,1600.0,4561.0,661,24.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-chorrillos-lima-peru,diciembre de 2026
+"Chorrillos, Lima (Perú)",alquiler,Apartamentos,45,1763,,,507,24.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-chorrillos-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",alquiler,todos,85,2600,2200.0,3000.0,747,34.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-jesus-maria-lima-peru,diciembre de 2026
+"Jesús María, Lima (Perú)",alquiler,Apartamentos,82,2500,,,719,35.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-jesus-maria-lima-peru,diciembre de 2026
+"La Molina, Lima (Perú)",alquiler,todos,170,10049,3664.0,14990.0,2889,21.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-la-molina-lima-peru,diciembre de 2026
+"La Molina, Lima (Perú)",alquiler,Apartamentos,53,2700,,,776,23.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-la-molina-lima-peru,diciembre de 2026
+"La Molina, Lima (Perú)",alquiler,Casas,116,13249,,,3809,21.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-la-molina-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,todos,4495,3479,2500.0,5790.0,1000,33.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,Apartamentos,3879,3339,,,960,33.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,Casas,428,8696,,,2500,25.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,Estudios y apartaestudios,130,1800,,,517,42.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,Otros,58,2724,,,783,36.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",alquiler,todos,72,2475,1900.0,2970.0,712,35.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lince-lima-peru,diciembre de 2026
+"Lince, Lima (Perú)",alquiler,Apartamentos,68,2475,,,712,35.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-lince-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",alquiler,todos,32,1450,1288.0,1713.0,417,14.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-los-olivos-lima-peru,diciembre de 2026
+"Los Olivos, Lima (Perú)",alquiler,Apartamentos,31,1400,,,402,14.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-los-olivos-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",alquiler,todos,97,2500,2200.0,3200.0,719,31.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-magdalena-del-mar-lima-peru,diciembre de 2026
+"Magdalena del Mar, Lima (Perú)",alquiler,Apartamentos,94,2500,,,719,31.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-magdalena-del-mar-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,todos,1373,3826,2957.0,5566.0,1100,37.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,Apartamentos,1313,3826,,,1100,36.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,Casas,33,10088,,,2900,35.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-miraflores-lima-peru,diciembre de 2026
+Perú,alquiler,todos,4686,3479,2490.0,5850.0,1000,33.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-peru,diciembre de 2026
+Perú,alquiler,Apartamentos,3957,3305,,,950,33.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-peru,diciembre de 2026
+Perú,alquiler,Casas,523,8001,,,2300,25.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-peru,diciembre de 2026
+Perú,alquiler,Estudios y apartaestudios,134,1800,,,517,42.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-peru,diciembre de 2026
+Perú,alquiler,Otros,72,2994,,,861,36.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",alquiler,todos,60,2150,1747.0,2425.0,618,28.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-pueblo-libre-lima-peru,diciembre de 2026
+"Pueblo Libre, Lima (Perú)",alquiler,Apartamentos,55,2200,,,632,28.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-pueblo-libre-lima-peru,diciembre de 2026
+"Punta Hermosa, Lima (Perú)",alquiler,todos,37,5625,3479.0,17393.0,1617,,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-punta-hermosa-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",alquiler,todos,132,3240,2400.0,4522.0,931,29.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-borja-lima-peru,diciembre de 2026
+"San Borja, Lima (Perú)",alquiler,Apartamentos,113,3230,,,929,29.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-borja-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,todos,787,5566,3667.0,9044.0,1600,37.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,Apartamentos,717,5218,,,1500,36.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,Casas,56,12935,,,3719,34.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-isidro-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",alquiler,todos,129,2000,1650.0,2352.0,575,28.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-miguel-lima-peru,diciembre de 2026
+"San Miguel, Lima (Perú)",alquiler,Apartamentos,112,2000,,,575,28.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-san-miguel-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,todos,590,4056,2783.0,6957.0,1166,27.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,Apartamentos,504,3765,,,1082,27.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,Casas,67,8840,,,2541,25.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",alquiler,todos,99,2200,1835.0,2600.0,632,35.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-surquillo-lima-peru,diciembre de 2026
+"Surquillo, Lima (Perú)",alquiler,Apartamentos,87,2190,,,630,35.0,PEN,Perú,https://www.aptologia.com/estudios/indice-precios-alquiler-surquillo-lima-peru,diciembre de 2026

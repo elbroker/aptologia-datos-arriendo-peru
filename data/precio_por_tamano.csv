@@ -1,0 +1,26 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+"Barranco, Lima (Perú)",alquiler,40-69,106,2500,50,719,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",alquiler,70-99,54,3142,39,903,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barranco-lima-peru,diciembre de 2026
+"Barranco, Lima (Perú)",alquiler,150+,30,9384,35,2698,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-barranco-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,<40,95,1700,52,489,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,40-69,846,2300,42,661,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,70-99,976,2700,33,776,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,100-149,1020,3700,31,1064,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lima-peru,diciembre de 2026
+Lima (Perú),alquiler,150+,1472,7163,30,2059,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,40-69,186,2516,44,723,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,70-99,326,3170,37,911,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,100-149,454,3945,33,1134,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-miraflores-lima-peru,diciembre de 2026
+"Miraflores, Lima (Perú)",alquiler,150+,386,6957,34,2000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-miraflores-lima-peru,diciembre de 2026
+Perú,alquiler,<40,97,1700,52,489,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-peru,diciembre de 2026
+Perú,alquiler,40-69,866,2271,42,653,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-peru,diciembre de 2026
+Perú,alquiler,70-99,990,2700,33,776,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-peru,diciembre de 2026
+Perú,alquiler,100-149,1062,3651,31,1050,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-peru,diciembre de 2026
+Perú,alquiler,150+,1565,7000,29,2012,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,40-69,111,2600,49,747,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,70-99,63,3131,41,900,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,100-149,149,4440,36,1276,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-san-isidro-lima-peru,diciembre de 2026
+"San Isidro, Lima (Perú)",alquiler,150+,455,8175,34,2350,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-san-isidro-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,40-69,50,2198,36,632,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,70-99,88,2372,28,682,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,100-149,142,3140,26,903,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
+"Santiago de Surco, Lima (Perú)",alquiler,150+,304,6957,26,2000,PEN,Perú,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-santiago-de-surco-lima-peru,diciembre de 2026
